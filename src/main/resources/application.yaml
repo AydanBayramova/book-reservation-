@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: book-reservation
+  datasource:
+    url: jdbc:postgresql://localhost:5432/postgres
+    username: postgres
+    password: Aba32835
+
+  liquibase:
+    change-log: classpath:liquibase/changeLog/db.changelog-master.yaml
